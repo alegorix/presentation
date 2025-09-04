@@ -1,0 +1,60 @@
+/* Styles généraux pour l'ensemble du site */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Styles pour la barre de navigation (horizontale) */
+.nav-bar {
+  display: flex; /* Flexbox pour les liens de navigation */
+  justify-content: space-around; /* Espace équitable entre les liens */
+  align-items: center; /* Centrer verticalement */
+  background-color: #333;
+  padding: 15px;
+}
+.nav-bar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Styles pour le conteneur principal */
+main {
+  display: flex;
+  flex-direction: column; /* Mise en page 1 colonne par défaut (mobile) */
+  flex: 1; /* Permet au contenu de pousser le footer vers le bas */
+  padding: 15px;
+  gap: 15px;
+}
+
+/* Styles pour les colonnes */
+.colonne {
+  padding: 20px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
+
+/* Styles pour le pied de page */
+footer {
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto; /* Pousse le footer vers le bas */
+}
+
+.iconfcb {color: blue; font-size: 200px;}
+
+
+/* Media query pour les écrans de bureau (3 colonnes) */
+@media screen and (min-width: 992px) {
+  main {
+    flex-direction: row; /* Passage en mode 3 colonnes */
+  }
+  .colonne {
+    flex: 1; /* Chaque colonne prend une part égale de l'espace disponible */
+  }
+}
